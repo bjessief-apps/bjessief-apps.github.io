@@ -113,10 +113,16 @@ figcaption { font: 12.5px/1.45 var(--mono); color: var(--muted); margin-top: 8px
 .ctpe .code { color: var(--pen); }
 .ctpe .say { color: var(--ink); font-family: var(--body); font-size: 15px; margin-top: 10px; }
 
+/* Xaltion Labs and ezpeech */
+.studio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+.pair .phone { max-width: 220px; margin: 0 auto; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 16px; font: 500 14px/1.4 var(--mono); }
+
 footer { padding: 36px 0 56px; font: 13px/1.6 var(--mono); color: var(--muted); }
 
 @media (max-width: 880px) {
-  .hero, .book-intro, .compare, .labeler, .measured, .two, .ctpe { grid-template-columns: 1fr; }
+  .hero, .book-intro, .compare, .labeler, .measured, .two, .ctpe, .studio { grid-template-columns: 1fr; }
   .projects { grid-template-columns: 1fr; }
   .cover { max-width: 420px; }
 }
@@ -209,6 +215,46 @@ footer { padding: 36px 0 56px; font: 13px/1.6 var(--mono); color: var(--muted); 
   </div>
 </section>
 
+<section id="xaltion-labs">
+  <div class="wrap studio">
+    <div>
+      <p class="kicker">My app studio</p>
+      <h2>Xaltion Labs</h2>
+      <p>I started Xaltion Labs to put my tools out as everyday software: pay once, no subscriptions, and nothing collected about the people using it.</p>
+      <h3 style="margin-top:22px">Payday Route</h3>
+      <div class="tags"><span class="tag">Live product</span><span class="tag">Web app</span><span class="tag">Checkout</span></div>
+      <p>The first Xaltion Labs app, out now with a 14-day free trial. It puts paydays and bill due dates on one calendar, shows which paycheck covers each bill, splits big bills across checks, and works out how much is safe to spend each day. Budgets stay in the browser, with no bank connection.</p>
+      <div class="pattern"><b>The pattern I built around</b>Bills don't line up with paydays, so the real question is which check covers which bill, and what's left for today.</div>
+      <div class="links"><a href="https://paydayroute.xaltionlabs.com/" target="_blank" rel="noopener">Try Payday Route ↗</a><a href="https://xaltionlabs.com/" target="_blank" rel="noopener">xaltionlabs.com ↗</a></div>
+    </div>
+    <figure>
+      <div class="pair">
+        <div class="phone"><img src="img/payday-calendar.jpg" alt="Payday Route calendar for an example December, with paydays, bills and the amount available each day" width="390" height="844"></div>
+        <div class="phone"><img src="img/payday-today.jpg" alt="Payday Route summary: $41.93 safe to spend today, with money coming in, going out and set aside for savings" width="390" height="844"></div>
+      </div>
+      <figcaption style="text-align:center">Example month</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="ezpeech">
+  <div class="wrap studio">
+    <div>
+      <h2>ezpeech and Read Clipboard</h2>
+      <div class="tags"><span class="tag">Android app</span><span class="tag">Desktop app</span><span class="tag">On-device speech</span><span class="tag">ezpeech coming soon</span></div>
+      <p>Two apps that read text out loud. ezpeech is the phone half: copy or select text on Android and it reads it in realistic voices, highlighting each word as it goes. Tap any word to start reading from there. The speech is made on the phone itself, so nothing gets sent to an outside service.</p>
+      <p>Read Clipboard is the desktop half. Whatever I copy on my PC, it reads aloud, so I can listen to long replies and docs while I work.</p>
+    </div>
+    <figure>
+      <div class="pair">
+        <div class="phone"><img src="img/ezpeech-reader.jpg" alt="ezpeech reading a clip aloud, with the current word highlighted, plus pause, skip and speed controls" width="540" height="1080"></div>
+        <div class="phone"><img src="img/ezpeech-voice.jpg" alt="ezpeech reading preferences: theme, voice pitch, offline voice, and read aloud on open" width="540" height="1080"></div>
+      </div>
+      <figcaption style="text-align:center">Recreated screens</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="more">
   <div class="wrap">
     <h2>More things I've built</h2>
@@ -259,6 +305,7 @@ footer { padding: 36px 0 56px; font: 13px/1.6 var(--mono); color: var(--muted); 
         <li><span class="when">2019–20</span><div><strong>Tech support and triage, DISH Network</strong><span class="d">Took tech support calls, found the real problem, and fixed it on the spot or sent it to the right team with clear notes.</span></div></li>
         <li><span class="when">2022–23</span><div><strong>Sales rep, Cricket Wireless</strong><span class="d">Troubleshot customers' phones and moved their contacts, photos, and data over to new phones during upgrades.</span></div></li>
         <li><span class="when">2026</span><div><strong>Lead, distribution center</strong><span class="d">Built LPT and Floor Tracker for the crew. Features from Floor Tracker went into the company's management dashboard. Trained 30+ new hires.</span></div></li>
+        <li><span class="when">2026</span><div><strong>Founder, Xaltion Labs</strong><span class="d">Started an independent app studio and launched Payday Route with a free trial and live checkout.</span></div></li>
         <li><span class="when">Now</span><div><strong>IT Support Professional Certificate, Coursera</strong><span class="d">Finished Technical Support Fundamentals and The Bits and Bytes of Computer Networking; working through the rest.</span></div></li>
       </ul>
     </div>
